@@ -1,6 +1,6 @@
 # Color Selector MCP Server
 
-An MCP server for color selection and combination lookup based on the [Sanzo Wada](https://en.wikipedia.org/wiki/Sanzo_Wada) color system (159 colors, ~400 curated combinations).
+An MCP server for color selection and combination lookup based on the [Sanzo Wada](https://en.wikipedia.org/wiki/Sanzo_Wada) color system (159 colors, ~400 curated combinations). MCP server created based on https://github.com/dblodorn/sanzo-wada repo.
 
 ## Tools
 
