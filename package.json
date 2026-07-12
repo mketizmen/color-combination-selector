@@ -6,6 +6,8 @@
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
+    "prepare": "npm run build && chmod +x dist/index.js",
+		"postinstall": "chmod +x dist/index.js || true",
     "start": "node dist/index.js",
     "seed": "node dist/seed.js",
     "dev": "tsc && node dist/index.js"
