@@ -4,14 +4,16 @@
   "description": "MCP server for color selection and combination lookup",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "color-selector-mcp": "dist/index.js"
+  },
+  "files": ["dist","colors.db"],
   "scripts": {
     "build": "tsc",
-    "prepare": "npm run build && chmod +x dist/index.js",
-	"postinstall": "chmod +x dist/index.js || true",
+    "prepare": "npm run build",
     "start": "npm run build && node dist/index.js",
     "seed": "node dist/seed.js",
     "dev": "DEBUG=true npm run build && npx @modelcontextprotocol/inspector -e DEBUG=true node dist/index.js"
-	  
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.9.0",
