@@ -7,7 +7,7 @@
   "bin": {
     "color-selector-mcp": "dist/index.js"
   },
-  "files": ["dist","colors.db"],
+  "files": ["dist","colors.db","colors.json"],
   "scripts": {
     "build": "tsc",
     "prepare": "npm run build",
