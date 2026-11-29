@@ -1,11 +1,11 @@
 import initSqlJs, { type Database as SqlJsDatabase } from "sql.js";
 import fs from "fs";
-import path from "path";
-import { fileURLToPath } from "url";
+import { fileURLToPath } from "node:url";
+import path from "node:path";
 import type { Color, RawColor } from "./types.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DB_PATH = path.resolve(__dirname, "..", "colors.db");
+const DB_PATH = path.join(__dirname, "..", "colors.db");
 
 const EXPECTED_COLORS_COLUMNS = ["id", "index_id", "name", "slug", "hex", "rgb_array", "cmyk_array", "use_count"];
 const EXPECTED_COMBOS_COLUMNS = ["id", "color_count"];
